@@ -20,12 +20,12 @@
 * **Frameworks & Data Science:** PyTorch, Scikit-learn, NumPy, Pandas, Polars, Transformers
 * **ML & Models:** LLM architecture, Transformer / SSM hybrids, summarization
 * **Engineering, MLOps & Inference:** Production ML, inference optimization, vLLM, SGLang, TensorRT-LLM
-* **AI Agents & Tools:** AI agents (фреймворки с ИИ-агентами), LLM integration (OpenRouter), Browser Automation (Playwright), Autonomous Agents
+* **AI Agents & Tools:** AI agents(LangGraph, LangChain), Browser Automation (Playwright), n8n
 
 ### Backend & API
 
 * **Frameworks:** FastAPI, Django
-* **Tools:** Pydantic v2, SQLAlchemy, Alembic, JWT, (Swagger/ReDoc), structlog
+* **Tools:** Pydantic v2, SQLAlchemy, Alembic, JWT, (Swagger/ReDoc)
 * **Architecture:** Clean Architecture, Event-Driven, Microservices, Mesh Networking
 
 ### Базы данных & Брокеры
